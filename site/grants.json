@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-16",
+  "checked": "2026-11-30",
   "grants": [
     {
       "id": "eyuf",
@@ -262,7 +262,7 @@
       "ielts": null,
       "cycles": [
         {
-          "o": "2026-11-15",
+          "o": "2026-12-01",
           "c": "2027-01-15",
           "a": 1
         }
@@ -320,9 +320,9 @@
         ]
       },
       "note": {
-        "ru": "Приём обычно открывается в середине ноября (в 2025 году — 14–17 ноября) и закрывается в середине января (в 2026 году — 15 января).",
-        "uz": "Qabul odatda noyabr o‘rtasida ochiladi (2025-yilda 14–17-noyabr) va yanvar o‘rtasida yopiladi (2026-yilda 15-yanvar).",
-        "en": "Applications usually open in mid-November (14–17 November in 2025) and close in mid-January (15 January in 2026)."
+        "ru": "Приём на 2027/28 ещё не открыт: 26 ноября 2026 года программа объявила, что он откроется скоро. В прошлом году приём шёл с 14 ноября 2025 по 15 января 2026 года.",
+        "uz": "2027/28 uchun qabul hali ochilmagan: 2026-yil 26-noyabrda dastur tez orada ochilishini e’lon qildi. O‘tgan yili qabul 2025-yil 14-noyabrdan 2026-yil 15-yanvargacha bo‘ldi.",
+        "en": "Applications for 2027/28 are not open yet: on 26 November 2026 the programme announced they will open soon. Last year they ran from 14 November 2025 to 15 January 2026."
       }
     },
     {
@@ -1225,16 +1225,19 @@
       "req": {
         "ru": [
           "Иностранный студент, поступающий в магистратуру или PhD во Франции",
+          "Возраст: до 29 лет (магистратура), до 35 лет (PhD)",
           "Направления: инженерия, цифровые технологии, экология, биология и здоровье, право, экономика и менеджмент, политология и др.",
           "Подача только через международный отдел французского вуза"
         ],
         "uz": [
           "Fransiyada magistratura yoki PhD ga kirayotgan xorijiy talaba",
+          "Yosh: magistratura uchun 29 yoshgacha, PhD uchun 35 yoshgacha",
           "Yo‘nalishlar: muhandislik, raqamli texnologiyalar, ekologiya, biologiya va sog‘liq, huquq, iqtisodiyot va menejment, siyosatshunoslik va boshqalar",
           "Hujjatlar faqat fransuz oliygohining xalqaro bo‘limi orqali topshiriladi"
         ],
         "en": [
           "International student entering a master’s or PhD in France",
+          "Age: up to 29 (master’s), up to 35 (PhD)",
           "Fields include engineering, digital, ecological transition, biology and health, law, economics and management, political science",
           "Applications go only through the French university’s international office"
         ]
@@ -1414,6 +1417,11 @@
         {
           "o": "2026-09-01",
           "c": "2026-12-01"
+        },
+        {
+          "o": "2027-09-01",
+          "c": "2027-12-01",
+          "a": 1
         }
       ],
       "link": "https://www.polyu.edu.hk/ls/news-and-events/news/2026/20260904_hkpfs-202728/",
@@ -1463,9 +1471,9 @@
         ]
       },
       "note": {
-        "ru": "Приём на 2027–28 открыт с 1 сентября по 1 декабря 2026 года (до 12:00 по Гонконгу).",
-        "uz": "2027–28 uchun qabul 2026-yil 1-sentabrdan 1-dekabrgacha ochiq (Gonkong vaqti bilan soat 12:00 gacha).",
-        "en": "Applications for 2027–28 are open from 1 September to 1 December 2026 (until 12:00 noon Hong Kong time)."
+        "ru": "Приём на 2027–28 шёл с 1 сентября по 1 декабря 2026 года (до 12:00 по Гонконгу). Следующий обычно открывается 1 сентября и закрывается в начале декабря.",
+        "uz": "2027–28 uchun qabul 2026-yil 1-sentabrdan 1-dekabrgacha bo‘ldi (Gonkong vaqti bilan soat 12:00 gacha). Keyingisi odatda 1-sentabrda ochilib, dekabr boshida yopiladi.",
+        "en": "Applications for 2027–28 ran from 1 September to 1 December 2026 (until 12:00 noon Hong Kong time). The next round usually opens on 1 September and closes in early December."
       }
     },
     {
@@ -1580,19 +1588,19 @@
       },
       "req": {
         "ru": [
-          "Гражданство страны вне ЕЭЗ (кроме Швейцарии и Суринама)",
+          "Гражданство страны вне ЕЭЗ",
           "Зачисление в вуз Нидерландов, который участвует в программе",
           "Высокие оценки и мотивационное письмо",
           "Нет диплома нидерландского вуза"
         ],
         "uz": [
-          "YeIH dan tashqari mamlakat fuqaroligi (Shveytsariya va Surinamdan tashqari)",
+          "YeIH dan tashqari mamlakat fuqaroligi",
           "Dasturda qatnashadigan Niderlandiya oliygohiga qabul",
           "Yuqori baholar va motivatsion xat",
           "Niderlandiya oliygohi diplomi yo‘q"
         ],
         "en": [
-          "Non-EEA nationality (not Switzerland or Suriname)",
+          "Non-EEA nationality",
           "Admission to a participating Dutch university",
           "Excellent grades and a motivation letter",
           "No previous degree from a Dutch institution"
